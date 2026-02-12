@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+dist/
+.env
+
+# Tooling
+.DS_Store
+*.log
+.vscode/
+
+# Build artifacts
+client/dist/
+client/node_modules/
+server/node_modules/
